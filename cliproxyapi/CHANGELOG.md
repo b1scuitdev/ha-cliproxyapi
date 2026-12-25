@@ -1,3 +1,7 @@
+# 8.1.38-1
+
+Update official CLIProxyAPI to v8.1.38. Review upstream release notes before merging.
+
 # 8.1.31-1
 
 Update official CLIProxyAPI to v8.1.31. Review upstream release notes before merging.
